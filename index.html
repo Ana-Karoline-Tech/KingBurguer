@@ -354,6 +354,48 @@
           </div>
         </div>
       </section>
+
+       <!-- NinjaCarousel -->
+      <section id="ninja-carousel" class="ninja-gradient min-h-[80vh] md:min-h-[85vh] py-16 md:py-20 relative overflow-hidden w-full" aria-roledescription="carousel">
+        <div class="ninja-carousel w-full h-full relative overflow-hidden">
+          <div class="relative w-full carousel-height">
+            <div id="ninja-slide-0" class="ninja-slide ninja-slide-active absolute inset-0 w-full flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 px-4 md:px-0" data-slide="0">
+              <div class="max-w-7xl mx-auto w-full flex flex-col md:flex-row items-center justify-between gap-12">
+                <div class="md:w-1/2 text-white text-center md:text-left ninja-slide-text">
+                  <div class="inline-block bg-[#FFD100] text-secondary font-display px-6 py-2 rounded-lg text-xl mb-6">KIDS MENU</div>
+                  <h2 class="font-display text-5xl md:text-7xl mb-6 leading-tight uppercase">O PODER NINJA CHEGOU AO KB!</h2>
+                  <p class="text-xl md:text-2xl font-bold mb-8 opacity-90">Peça seu King Jr. e colecione os brinquedos das Tartarugas Ninja!</p>
+                  <button class="bg-white text-[#004D2C] px-10 py-4 rounded-full font-display text-xl hover:bg-primary hover:text-white transition">Quero Meu King Jr.</button>
+                </div>
+                <div class="md:w-1/2 relative ninja-slide-img">
+                  <img alt="King Jr Tartarugas Ninja - Donatello" class="w-full h-auto drop-shadow-2xl rounded-lg" src="public/images/tartarugas1.gif" />
+                </div>
+              </div>
+            </div>
+            <div id="ninja-slide-1" class="ninja-slide ninja-slide-orange absolute inset-0 w-full flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 px-4 md:px-0" data-slide="1" hidden>
+              <div class="max-w-7xl mx-auto w-full flex flex-col md:flex-row items-center justify-between gap-12">
+                <div class="md:w-1/2 text-white text-center md:text-left ninja-slide-text">
+                  <div class="inline-block bg-[#FFD100] text-secondary font-display px-6 py-2 rounded-lg text-xl mb-6">KIDS MENU</div>
+                  <h2 class="font-display text-5xl md:text-7xl mb-6 leading-tight uppercase">O PODER NINJA CHEGOU AO BK!</h2>
+                  <p class="text-xl md:text-2xl font-bold mb-8 opacity-90">Peça seu King Jr. e colecione os brinquedos das Tartarugas Ninja!</p>
+                  <button class="bg-white text-[#004D2C] px-10 py-4 rounded-full font-display text-xl hover:bg-primary hover:text-white transition">Quero Meu King Jr.</button>
+                </div>
+                <div class="md:w-1/2 relative ninja-slide-img">
+                  <img alt="King Jr Tartarugas Ninja - Leonardo" class="w-full h-auto drop-shadow-2xl rounded-lg" src="public/images/media.gif" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="ninja-carousel-prev absolute left-5 top-1/2 -translate-y-1/2 z-20 w-12 h-12 md:w-14 md:h-14 rounded-full bg-white/40 hover:bg-white/60 text-white flex items-center justify-center text-2xl md:text-3xl font-bold transition" aria-label="Slide anterior">‹</button>
+        <button type="button" class="ninja-carousel-next absolute right-5 top-1/2 -translate-y-1/2 z-20 w-12 h-12 md:w-14 md:h-14 rounded-full bg-white/40 hover:bg-white/60 text-white flex items-center justify-center text-2xl md:text-3xl font-bold transition" aria-label="Próximo slide">›</button>
+        <div class="absolute bottom-0 left-0 right-0 py-3 bg-secondary/90">
+          <div class="flex justify-center gap-2" role="tablist" aria-label="Slides do carrossel">
+            <button type="button" class="ninja-carousel-dot rounded-sm bg-secondary transition w-2.5 h-2.5" aria-label="Slide 1 de 2" aria-current="true" data-index="0"></button>
+            <button type="button" class="ninja-carousel-dot rounded-sm bg-secondary transition w-2.5 h-2.5" aria-label="Slide 2 de 2" aria-current="false" data-index="1"></button>
+          </div>
+        </div>
+      </section>
     </main>
   </body>
 </html>
