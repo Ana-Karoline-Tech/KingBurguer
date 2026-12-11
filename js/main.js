@@ -38,7 +38,48 @@ const initMobileMenu = () => {
   });
 };
 
+const initNinjaCarousel = () => {
+  const carousel = document.querySelector("#ninja-carousel");
+  if (!carousel) return;
+
+  const slides = [...carousel.querySelectorAll(".ninja-slide")];
+  const dots = [...carousel.querySelectorAll(".ninja-carousel-dot")];
+  const previousButton = carousel.querySelector(".ninja-carousel-prev");
+  const nextButton = carousel.querySelector(".ninja-carousel-next");
+  let currentSlide = 0;
+
+  if (!slides.length) return;
+
+  const showSlide = (index) => {
+    currentSlide = (index + slides.length) % slides.length;
+
+    slides.forEach((slide, slideIndex) => {
+      const isActive = slideIndex === currentSlide;
+      slide.hidden = !isActive;
+      slide.classList.toggle("ninja-slide-active", isActive);
+    });
+
+    dots.forEach((dot, dotIndex) => {
+      const isActive = dotIndex === currentSlide;
+      dot.setAttribute("aria-current", String(isActive));
+      dot.classList.toggle("ninja-dot-active", isActive);
+    });
+  };
+
+  previousButton?.addEventListener("click", () => showSlide(currentSlide - 1));
+  nextButton?.addEventListener("click", () => showSlide(currentSlide + 1));
+
+  dots.forEach((dot) => {
+    dot.addEventListener("click", () => {
+      showSlide(Number(dot.dataset.index));
+    });
+  });
+
+  showSlide(0);
+};
+
 document.addEventListener("DOMContentLoaded", () => {
   initMobileMenu();
+  initNinjaCarousel();
   console.log("🍔 King Burger: Menu inicializado");
 });
